@@ -462,3 +462,5 @@ Your Zaptro E-Commerce Platform is:
 **Version:** 1.0.0  
 **Made with ❤️ for great e-commerce experiences**
 
+#   Z a p t r o  
+ 
